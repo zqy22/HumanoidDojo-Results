@@ -1,0 +1,5 @@
+data/
+pull-sources.json
+video-sources.json
+__pycache__/
+*.pyc

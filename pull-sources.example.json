@@ -1,0 +1,19 @@
+{
+  "renderer-a": {
+    "ssh": "dojo-renderer-a",
+    "root": "/srv/dojo/results",
+    "benchmark": "/srv/HumanoidDojo-Benchmark",
+    "renderer_host": "renderer-a",
+    "inference_host": "renderer-a",
+    "evaluation": {
+      "config": "/srv/dojo/main.json",
+      "models": {
+        "policy-a": {
+          "checkpoint": "/srv/dojo/models/my-policy/checkpoint",
+          "model_config": "/srv/dojo/models/my-policy/model.json",
+          "policy_python": "/srv/dojo/envs/my-policy/bin/python"
+        }
+      }
+    }
+  }
+}
